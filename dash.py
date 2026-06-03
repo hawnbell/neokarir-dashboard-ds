@@ -44,7 +44,7 @@ job_df = load_data()
 
 # --- SIDEBAR NAVIGATION ---
 with st.sidebar:
-    st.image("https://raw.githubusercontent.com/hawnbell/neokarir-dashboard-ds/main/neokarir.png") 
+    st.image("https://raw.githubusercontent.com/hawnbell/neokarir-dashboard-ds/main/logo.png") 
     st.markdown("## 🧭 Navigasi Dashboard")
     menu_pilihan = st.radio("Pilih Halaman Analisis:", ["💼 Analisis Pasar Kerja", "🧪 Evaluasi A/B Testing"])
 
